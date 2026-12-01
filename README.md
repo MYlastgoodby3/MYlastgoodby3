@@ -1,5 +1,5 @@
 <p align="left">
- $\color{#537b54}{☆}$ <a href="https://decomytree.net/t/npbxscbh>DECOMYTREE!!</a>
+ $\color{#537b54}{☆}$ <a href="https://decomytree.net/t/npbxscbh">DECOMYTREE!!</a>
 
 
 <img width="660" height="430" alt="Başlıksız233_20260930221302" src="https://github.com/user-attachments/assets/49c3423a-355b-44c4-9c42-61860d8ade36" />
