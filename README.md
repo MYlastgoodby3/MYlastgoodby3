@@ -1,4 +1,4 @@
-<p align="left">
+
  $\color{#537b54}{☆}$ <a href="https://decomytree.net/t/npbxscbh">DECOMYTREE!!</a>
 
 
