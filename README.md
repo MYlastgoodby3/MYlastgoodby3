@@ -19,7 +19,7 @@ A persistent fear of being left behind or forgotten by those you care about. You
 °❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*
 
 
- TYYSMMM https://github.com/pt-ship-nominations &  https://github.com/pony-town-nominations FOR INCLUDING Mİİ!!!
+ TYYSMMM https://github.com/pt-ship-nominations &  https://github.com/pony-town-nominations FOR INCLUDING ME
 
-MYlastgoodby3 as ponytowns Mipha from The Legend of Zelda: Breath of the Wild!!!!
+MYlastgoodby3 as ponytowns Mipha from The Legend of Zelda: Breath of the Wild
 
