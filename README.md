@@ -5,12 +5,22 @@
 
 <img width="660" height="430" alt="Başlıksız233_20260930221302" src="https://github.com/user-attachments/assets/49c3423a-355b-44c4-9c42-61860d8ade36" />
 
-# Fear of Abandonment
+# athazagoraphobia
 
-*noun /fɪər əv əˈbændənmənt/*
+*noun*
 
-A persistent fear of being left behind or forgotten by those you care about. You struggle to feel secure in relationships, constantly fearing that the people you love will eventually leave you.
+The fear of forgetting, being forgotten or ignored, or being replaced.
 
+
+---
+
+# cataphobia
+
+*/ka•tuh•foh•bee•uh/*
+
+*noun*
+
+The fear of dying and leaving words unsaid.
 
 
 
