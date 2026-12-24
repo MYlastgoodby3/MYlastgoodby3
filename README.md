@@ -1,5 +1,5 @@
 
- $\color{#537b54}{☆}$ <a href="https://decomytree.net/t/npbxscbh">DECOMYTREE!!🎄🎄</a> <---pleaseee??? ılldoeverythingheheh
+ 
 >$\color{#e3613f}{☆}$ <a href="https://lastgoodby3.atabook.org/">Ata</a>$\color{#e3613f}{✿}$ <a href="https://squid0lvbe3.straw.page">Straw</p 
 
 
