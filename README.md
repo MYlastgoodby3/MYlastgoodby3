@@ -12,20 +12,6 @@
 The fear of forgetting, being forgotten or ignored, or being replaced.
 
 
----
-
-# cataphobia
-
-*/ka•tuh•foh•bee•uh/*
-
-*noun*
-
-The fear of dying and leaving words unsaid.
-
-
-
-
-
 °❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*
 
 
