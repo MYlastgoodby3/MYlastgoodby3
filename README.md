@@ -11,7 +11,33 @@
 
 The fear of forgetting, being forgotten or ignored, or being replaced.
 
-  <--- "I want to know what 'I love you' means."
+ 
+
+<svg width="450" height="80" xmlns="http://www.w3.org/2000/svg">
+  <text x="225" y="40"
+        text-anchor="middle"
+        font-family="Georgia"
+        font-size="15"
+        fill="#D9A58D">
+
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="0 0; 0 -8; 0 0"
+      dur="2s"
+      repeatCount="indefinite"/>
+
+    <animate
+      attributeName="fill"
+      values="#D9A58D; #B58ACB; #D9A58D"
+      dur="5s"
+      repeatCount="indefinite"/>
+
+    I want to know what 'I love you' means. dear lana
+  </text>
+</svg>
+
+
 
 
 
@@ -25,15 +51,4 @@ MYlastgoodby3 as ponytowns Mipha from The Legend of Zelda: Breath of the Wild
 
 
 
-
-<table>
-  <tr>
-    <td>
-      <img src="<img width="400" height="300" alt="Ekran görüntüsü 2026-10-16 232856" src="https://github.com/user-attachments/assets/ed5cd326-d770-4304-9ce4-0060dc88e666" />  ">
-    </td>
-    <td align="center" valign="middle">
-      "I want to know what 'I love you' means."
-    </td>
-  </tr>
-</table>
 
