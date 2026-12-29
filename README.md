@@ -11,32 +11,23 @@
 
 The fear of forgetting, being forgotten or ignored, or being replaced.
 
- 
 
-<svg width="450" height="80" xmlns="http://www.w3.org/2000/svg">
-  <text x="225" y="40"
+
+<svg width="350" height="80" xmlns="http://www.w3.org/2000/svg">
+  <text x="175" y="40"
         text-anchor="middle"
+        fill="#ffffff"
         font-family="Georgia"
-        font-size="15"
-        fill="#D9A58D">
-
+        font-size="15">
     <animateTransform
       attributeName="transform"
       type="translate"
       values="0 0; 0 -8; 0 0"
       dur="2s"
       repeatCount="indefinite"/>
-
-    <animate
-      attributeName="fill"
-      values="#D9A58D; #B58ACB; #D9A58D"
-      dur="5s"
-      repeatCount="indefinite"/>
-
-    I want to know what 'I love you' means. dear lana
+    I want to know what 'I love you' means. .dear lana
   </text>
 </svg>
-
 
 
 
