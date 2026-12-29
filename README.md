@@ -15,9 +15,8 @@ The fear of forgetting, being forgotten or ignored, or being replaced.
 <img width="300" height="200" alt="Ekran görüntüsü 2026-10-16 232856" src="https://github.com/user-attachments/assets/13452685-9065-4788-80e6-8a53aa839eda" />
 
 
-<p style="color:#B9A2D0;">
-  I want to know what 'I love you' means dear lana
-</p>
+<p style="color:#B9A2D0;">{ "I want to know what 'I love you' means dear lana"}$
+
 
 °❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*
 
