@@ -12,9 +12,10 @@
 The fear of forgetting, being forgotten or ignored, or being replaced.
 
 
-<img src="GIF_LINKİN" width="450" alt="I want to know what I love you means dear lana">
 
-
+<marquee behavior="alternate" direction="up" scrollamount="1" height="100">
+ "I want to know what 'I love you' means dear lana."
+</marquee>
 
 
 °❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*
