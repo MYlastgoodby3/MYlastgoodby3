@@ -13,9 +13,8 @@ The fear of forgetting, being forgotten or ignored, or being replaced.
 
 
 
-<marquee behavior="alternate" direction="up" scrollamount="1" height="100">
+
  "I want to know what 'I love you' means dear lana."
-</marquee>
 
 
 °❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*
