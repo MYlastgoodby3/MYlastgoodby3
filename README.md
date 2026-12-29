@@ -11,7 +11,7 @@
 
 The fear of forgetting, being forgotten or ignored, or being replaced.
 
-<img width="400" height="300" alt="Ekran görüntüsü 2026-10-16 232856" src="https://github.com/user-attachments/assets/ed5cd326-d770-4304-9ce4-0060dc88e666" />    <--- "I want to know what 'I love you' means."
+  <--- "I want to know what 'I love you' means."
 
 
 
@@ -22,4 +22,18 @@ The fear of forgetting, being forgotten or ignored, or being replaced.
  TYYSMMM https://github.com/pt-ship-nominations &  https://github.com/pony-town-nominations FOR INCLUDING ME
 
 MYlastgoodby3 as ponytowns Mipha from The Legend of Zelda: Breath of the Wild
+
+
+
+
+<table>
+  <tr>
+    <td>
+      <img src="<img width="400" height="300" alt="Ekran görüntüsü 2026-10-16 232856" src="https://github.com/user-attachments/assets/ed5cd326-d770-4304-9ce4-0060dc88e666" />  " width="450">
+    </td>
+    <td align="center" valign="middle">
+      "I want to know what 'I love you' means."
+    </td>
+  </tr>
+</table>
 
