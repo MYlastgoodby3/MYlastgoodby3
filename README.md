@@ -11,7 +11,9 @@
 
 The fear of forgetting, being forgotten or ignored, or being replaced.
 
-<img width="400" height="300" alt="Ekran görüntüsü 2026-10-16 232856" src="https://github.com/user-attachments/assets/ed5cd326-d770-4304-9ce4-0060dc88e666" />
+<img width="400" height="300" alt="Ekran görüntüsü 2026-10-16 232856" src="https://github.com/user-attachments/assets/ed5cd326-d770-4304-9ce4-0060dc88e666" />    <--- "I want to know what 'I love you' means."
+
+
 
 °❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*
 
